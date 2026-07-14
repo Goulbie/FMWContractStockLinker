@@ -1,0 +1,13 @@
+# Binary files
+*.dll
+*.pdb
+*.zip
+
+# Directories
+BepInEx_Temp/
+Libs/
+bepinex/
+obj/
+bin/
+.vs/
+.agents/
